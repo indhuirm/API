@@ -1,0 +1,424 @@
+2026-06-29 13:50:08.043 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 13:50:08.090 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 13:50:08.259 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 13:50:08.265 +05:30 [INF] Hosting environment: Development
+2026-06-29 13:50:08.266 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 13:50:09.517 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 13:50:10.107 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 615.8042ms
+2026-06-29 13:50:10.122 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 13:50:10.122 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 13:50:10.165 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 43.9706ms
+2026-06-29 13:50:10.239 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 118.2915ms
+2026-06-29 13:50:10.282 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 13:50:10.310 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.3407ms
+2026-06-29 13:50:21.782 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast - null null
+2026-06-29 13:50:21.815 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.Get (FastApi)'
+2026-06-29 13:50:21.870 +05:30 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[FastApi.WeatherForecast] Get() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 13:50:24.445 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.Get (FastApi) in 2557.9762ms
+2026-06-29 13:50:24.450 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.Get (FastApi)'
+2026-06-29 13:50:24.515 +05:30 [ERR] An unhandled exception occurred while processing the request.
+System.DivideByZeroException: Attempted to divide by zero.
+   at FastApi.Controllers.WeatherForecastController.Get() in C:\Users\indhu\source\repos\FastApi\FastApi\Controllers\WeatherForecastController.cs:line 26
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\indhu\source\repos\FastApi\FastApi\GlobalExceptionHandlerMiddleware.cs:line 21
+2026-06-29 13:50:24.564 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast - 500 null application/json 2781.6435ms
+2026-06-29 13:57:09.021 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 13:57:09.092 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 13:57:09.270 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 13:57:09.274 +05:30 [INF] Hosting environment: Development
+2026-06-29 13:57:09.277 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 13:57:10.245 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 13:57:10.754 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 533.8002ms
+2026-06-29 13:57:10.771 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 13:57:10.771 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 13:57:10.824 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 53.6452ms
+2026-06-29 13:57:10.926 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 155.3022ms
+2026-06-29 13:57:11.015 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 13:57:11.046 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.8541ms
+2026-06-29 13:57:17.757 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast - null null
+2026-06-29 13:57:17.793 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.Get (FastApi)'
+2026-06-29 13:57:17.846 +05:30 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[FastApi.WeatherForecast] Get() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 13:57:19.917 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.Get (FastApi) in 2057.1942ms
+2026-06-29 13:57:19.920 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.Get (FastApi)'
+2026-06-29 13:57:19.937 +05:30 [ERR] An unhandled exception occurred while processing the request.
+System.DivideByZeroException: Attempted to divide by zero.
+   at FastApi.Controllers.WeatherForecastController.Get() in C:\Users\indhu\source\repos\FastApi\FastApi\Controllers\WeatherForecastController.cs:line 26
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\indhu\source\repos\FastApi\FastApi\GlobalExceptionHandlerMiddleware.cs:line 21
+2026-06-29 13:57:19.968 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast - 500 null application/json 2211.7407ms
+2026-06-29 14:04:37.631 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 14:04:37.665 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 14:04:37.773 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 14:04:37.774 +05:30 [INF] Hosting environment: Development
+2026-06-29 14:04:37.776 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 14:04:39.086 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 14:04:39.524 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 462.7575ms
+2026-06-29 14:04:39.544 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 14:04:39.544 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 14:04:39.609 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 65.6249ms
+2026-06-29 14:04:39.691 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 148.0828ms
+2026-06-29 14:04:39.749 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 14:04:39.780 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.9806ms
+2026-06-29 14:04:50.496 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast - null null
+2026-06-29 14:04:50.528 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.Get (FastApi)'
+2026-06-29 14:04:50.606 +05:30 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[FastApi.WeatherForecast] Get() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:04:53.150 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.Get (FastApi) in 2527.0137ms
+2026-06-29 14:04:53.153 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.Get (FastApi)'
+2026-06-29 14:04:53.170 +05:30 [ERR] An unhandled exception occurred while processing the request.
+System.DivideByZeroException: Attempted to divide by zero.
+   at FastApi.Controllers.WeatherForecastController.Get() in C:\Users\indhu\source\repos\FastApi\FastApi\Controllers\WeatherForecastController.cs:line 26
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\indhu\source\repos\FastApi\FastApi\GlobalExceptionHandlerMiddleware.cs:line 21
+2026-06-29 14:04:53.205 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast - 500 null application/json 2711.2339ms
+2026-06-29 14:15:18.665 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 14:15:18.735 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 14:15:18.907 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 14:15:18.910 +05:30 [INF] Hosting environment: Development
+2026-06-29 14:15:18.913 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 14:15:19.878 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 14:15:20.282 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 425.9231ms
+2026-06-29 14:15:20.301 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 14:15:20.301 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 14:15:20.329 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 27.0022ms
+2026-06-29 14:15:20.437 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 135.2498ms
+2026-06-29 14:15:20.504 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 14:15:20.543 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 39.6928ms
+2026-06-29 14:15:28.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/badrequest - null null
+2026-06-29 14:15:28.371 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.BadRequestTest (FastApi)'
+2026-06-29 14:15:28.450 +05:30 [INF] Route matched with {action = "BadRequestTest", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BadRequestTest() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:15:34.624 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.BadRequestTest (FastApi) in 6157.5403ms
+2026-06-29 14:15:34.628 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.BadRequestTest (FastApi)'
+2026-06-29 14:15:34.651 +05:30 [ERR] An unhandled exception occurred while processing the request.
+System.ArgumentException: Invalid input provided
+   at FastApi.Controllers.WeatherForecastController.BadRequestTest() in C:\Users\indhu\source\repos\FastApi\FastApi\Controllers\WeatherForecastController.cs:line 37
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\indhu\source\repos\FastApi\FastApi\GlobalExceptionHandlerMiddleware.cs:line 21
+2026-06-29 14:15:34.693 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/badrequest - 400 null application/json 6366.6274ms
+2026-06-29 14:16:05.390 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/unauthorized - null null
+2026-06-29 14:16:05.415 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.UnauthorizedTest (FastApi)'
+2026-06-29 14:16:05.428 +05:30 [INF] Route matched with {action = "UnauthorizedTest", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult UnauthorizedTest() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:16:07.696 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.UnauthorizedTest (FastApi) in 2258.9742ms
+2026-06-29 14:16:07.699 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.UnauthorizedTest (FastApi)'
+2026-06-29 14:16:07.729 +05:30 [ERR] An unhandled exception occurred while processing the request.
+System.UnauthorizedAccessException: You must be logged in
+   at FastApi.Controllers.WeatherForecastController.UnauthorizedTest() in C:\Users\indhu\source\repos\FastApi\FastApi\Controllers\WeatherForecastController.cs:line 42
+   at lambda_method4(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at GlobalExceptionHandlerMiddleware.InvokeAsync(HttpContext context) in C:\Users\indhu\source\repos\FastApi\FastApi\GlobalExceptionHandlerMiddleware.cs:line 21
+2026-06-29 14:16:07.738 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/unauthorized - 401 null application/json 2348.3424ms
+2026-06-29 14:52:18.381 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 14:52:18.446 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 14:52:18.631 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 14:52:18.634 +05:30 [INF] Hosting environment: Development
+2026-06-29 14:52:18.637 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 14:52:19.607 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 14:52:20.171 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 576.8827ms
+2026-06-29 14:52:20.196 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 14:52:20.196 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 14:52:20.261 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 66.7548ms
+2026-06-29 14:52:20.342 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 147.6476ms
+2026-06-29 14:52:20.420 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 14:52:20.460 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 40.8878ms
+2026-06-29 14:52:29.579 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 14:52:29.618 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:52:29.702 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:52:29.730 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 14:52:29.773 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 55.059ms
+2026-06-29 14:52:29.780 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:52:29.788 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 208.8253ms
+2026-06-29 14:52:56.658 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 14:52:56.671 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:52:56.676 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:52:56.691 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 14:52:56.699 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 10.3147ms
+2026-06-29 14:52:56.715 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:52:56.723 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 65.0468ms
+2026-06-29 14:53:10.143 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 14:53:10.161 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:53:10.165 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:53:10.176 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 14:53:10.184 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 8.8598ms
+2026-06-29 14:53:10.191 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:53:10.197 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 54.7707ms
+2026-06-29 14:53:18.052 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 14:53:18.146 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 95.0689ms
+2026-06-29 14:53:18.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 14:53:18.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 14:53:18.235 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 18.2276ms
+2026-06-29 14:53:18.318 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 101.4555ms
+2026-06-29 14:53:18.403 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 14:53:18.432 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.2666ms
+2026-06-29 14:53:25.483 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 14:53:25.507 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:53:25.511 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:53:25.522 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 14:53:25.526 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 4.1156ms
+2026-06-29 14:53:25.532 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:53:25.540 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 57.1495ms
+2026-06-29 14:53:48.557 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 14:53:48.630 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 14:53:48.809 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 14:53:48.811 +05:30 [INF] Hosting environment: Development
+2026-06-29 14:53:48.815 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 14:53:50.259 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 14:53:50.771 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 537.5388ms
+2026-06-29 14:53:50.802 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 14:53:50.802 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 14:53:50.861 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 58.8833ms
+2026-06-29 14:53:50.964 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 161.8102ms
+2026-06-29 14:53:51.124 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 14:53:51.157 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 33.4197ms
+2026-06-29 14:53:58.440 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 14:53:58.497 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:53:58.551 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 14:53:58.577 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 14:53:58.613 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 47.8815ms
+2026-06-29 14:53:58.619 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 14:53:58.623 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 186.0139ms
+2026-06-29 15:05:51.015 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:05:51.033 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:05:51.035 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:05:51.038 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:05:51.042 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 4.296ms
+2026-06-29 15:05:51.047 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:05:51.057 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 42.5526ms
+2026-06-29 15:06:01.914 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:06:01.927 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:01.929 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:06:01.933 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:06:01.935 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 2.3424ms
+2026-06-29 15:06:01.938 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:01.942 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 29.4615ms
+2026-06-29 15:06:02.986 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:06:02.996 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:03.001 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:06:03.007 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:06:03.010 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 3.7188ms
+2026-06-29 15:06:03.014 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:03.015 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 28.9324ms
+2026-06-29 15:06:03.751 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:06:03.756 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:03.759 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:06:03.764 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:06:03.767 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 3.5355ms
+2026-06-29 15:06:03.769 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:03.772 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 21.4246ms
+2026-06-29 15:06:04.437 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:06:04.447 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:04.452 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:06:04.458 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:06:04.464 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 6.3679ms
+2026-06-29 15:06:04.467 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:04.470 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 33.9136ms
+2026-06-29 15:06:05.068 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:06:05.077 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:05.081 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:06:05.089 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:06:05.092 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 4.0992ms
+2026-06-29 15:06:05.095 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:05.097 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 29.6377ms
+2026-06-29 15:06:05.617 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:06:05.625 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:05.627 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:06:05.632 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:06:05.636 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 3.928ms
+2026-06-29 15:06:05.640 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:06:05.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 25.7762ms
+2026-06-29 15:08:07.214 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 15:08:07.293 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 79.1446ms
+2026-06-29 15:08:07.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 15:08:07.327 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 15:08:07.334 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 7.3732ms
+2026-06-29 15:08:07.371 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.4412ms
+2026-06-29 15:08:07.469 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 15:08:07.486 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.5119ms
+2026-06-29 15:08:14.373 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:08:14.378 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:08:14.380 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:08:14.387 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:08:14.390 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 3.9777ms
+2026-06-29 15:08:14.393 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:08:14.395 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 21.8071ms
+2026-06-29 15:18:37.379 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 15:18:37.428 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 15:18:37.585 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 15:18:37.587 +05:30 [INF] Hosting environment: Development
+2026-06-29 15:18:37.589 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 15:18:38.933 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 15:18:39.274 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 363.3409ms
+2026-06-29 15:18:39.298 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 15:18:39.298 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 15:18:39.372 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 72.9571ms
+2026-06-29 15:18:39.431 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 132.9228ms
+2026-06-29 15:18:39.508 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 15:18:39.530 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.0251ms
+2026-06-29 15:18:49.185 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:18:49.206 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:18:49.238 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:18:49.255 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:18:49.280 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 32.7081ms
+2026-06-29 15:18:49.283 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:18:49.284 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 99.112ms
+2026-06-29 15:19:24.058 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:19:24.074 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:19:24.076 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:19:24.080 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:19:24.082 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 2.9053ms
+2026-06-29 15:19:24.084 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:19:24.086 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 28.4036ms
+2026-06-29 15:20:00.077 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 15:20:00.124 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 47.875ms
+2026-06-29 15:20:00.151 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 15:20:00.151 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 15:20:00.160 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 9.0045ms
+2026-06-29 15:20:00.192 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.0431ms
+2026-06-29 15:20:00.249 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 15:20:00.266 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 18.3924ms
+2026-06-29 15:20:08.495 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:20:08.502 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:20:08.503 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:20:08.509 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:20:08.513 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 5.5342ms
+2026-06-29 15:20:08.516 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:20:08.518 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 23.0301ms
+2026-06-29 15:20:15.834 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:20:15.841 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:20:15.842 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:20:15.846 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:20:15.847 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 1.9466ms
+2026-06-29 15:20:15.851 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:20:15.853 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 18.659ms
+2026-06-29 15:20:48.060 +05:30 [INF] Now listening on: https://localhost:7254
+2026-06-29 15:20:48.114 +05:30 [INF] Now listening on: http://localhost:5278
+2026-06-29 15:20:48.251 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-29 15:20:48.253 +05:30 [INF] Hosting environment: Development
+2026-06-29 15:20:48.256 +05:30 [INF] Content root path: C:\Users\indhu\source\repos\FastApi\FastApi
+2026-06-29 15:20:49.248 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 15:20:49.592 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 367.2237ms
+2026-06-29 15:20:49.610 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 15:20:49.610 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 15:20:49.639 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 30.0693ms
+2026-06-29 15:20:49.731 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 121.0838ms
+2026-06-29 15:20:49.805 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 15:20:49.829 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.2332ms
+2026-06-29 15:20:54.698 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:20:54.719 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:20:54.770 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:20:54.793 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:20:54.821 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 38.3828ms
+2026-06-29 15:20:54.825 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:20:54.828 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 131.1343ms
+2026-06-29 15:21:23.632 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 15:21:23.679 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 47.8425ms
+2026-06-29 15:21:23.749 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/swagger-ui.css - null null
+2026-06-29 15:21:23.750 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/swagger-ui-standalone-preset.js - null null
+2026-06-29 15:21:23.750 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/swagger-ui-bundle.js - null null
+2026-06-29 15:21:23.868 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-06-29 15:21:23.868 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-06-29 15:21:23.878 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 127.451ms
+2026-06-29 15:21:23.882 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/swagger-ui.css - 200 152034 text/css 133.6436ms
+2026-06-29 15:21:23.901 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 15:21:23.929 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 29.9346ms
+2026-06-29 15:21:23.940 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 15:21:23.946 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-06-29 15:21:23.960 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 211.0642ms
+2026-06-29 15:21:24.010 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 71.875ms
+2026-06-29 15:21:24.372 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 15:21:24.385 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.0974ms
+2026-06-29 15:21:24.431 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/favicon-32x32.png - null null
+2026-06-29 15:21:24.441 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-06-29 15:21:24.444 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/favicon-32x32.png - 200 628 image/png 13.9561ms
+2026-06-29 15:21:26.195 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/index.html - null null
+2026-06-29 15:21:26.208 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/index.html - 200 null text/html;charset=utf-8 13.6706ms
+2026-06-29 15:21:26.235 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-29 15:21:26.252 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_framework/aspnetcore-browser-refresh.js - 200 16499 application/javascript; charset=utf-8 17.7235ms
+2026-06-29 15:21:26.257 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/_vs/browserLink - null null
+2026-06-29 15:21:26.289 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.5701ms
+2026-06-29 15:21:26.557 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - null null
+2026-06-29 15:21:26.564 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.8227ms
+2026-06-29 15:21:34.435 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - null null
+2026-06-29 15:21:34.444 +05:30 [INF] Executing endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:21:34.447 +05:30 [INF] Route matched with {action = "GetServiceIds", controller = "WeatherForecast"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetServiceIds() on controller FastApi.Controllers.WeatherForecastController (FastApi).
+2026-06-29 15:21:34.451 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-29 15:21:34.455 +05:30 [INF] Executed action FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi) in 5.2831ms
+2026-06-29 15:21:34.458 +05:30 [INF] Executed endpoint 'FastApi.Controllers.WeatherForecastController.GetServiceIds (FastApi)'
+2026-06-29 15:21:34.460 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7254/WeatherForecast/service-ids - 200 null application/json; charset=utf-8 24.3432ms

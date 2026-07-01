@@ -1,0 +1,83 @@
+[
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FastApi.WeatherForecast, FastApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  },
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "BadRequestTest",
+    "RelativePath": "WeatherForecast/badrequest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "ConflictTest",
+    "RelativePath": "WeatherForecast/conflict",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "NotFoundTest",
+    "RelativePath": "WeatherForecast/notfound",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "ServerErrorTest",
+    "RelativePath": "WeatherForecast/servererror",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "GetServiceIds",
+    "RelativePath": "WeatherForecast/service-ids",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FastApi.Controllers.WeatherForecastController",
+    "Method": "UnauthorizedTest",
+    "RelativePath": "WeatherForecast/unauthorized",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
